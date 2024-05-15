@@ -1,1 +1,0 @@
-For those looking to avoid ordering from McMaster! These options come from my own personal search for alternatives with the help of other fellow Canadian's in the CustomGCC Discord.  
