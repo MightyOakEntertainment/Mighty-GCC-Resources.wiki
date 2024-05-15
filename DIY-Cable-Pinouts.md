@@ -14,7 +14,7 @@ The GCC to USB-C pinout requires a 9 pin USB-C Connector often labeled for USB 3
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-USB-C-Cable-Pinout.png" width="800">
 
 ### GCC to USB-C - USB-C Pinout Example
-<img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-USB-C-Cable-Pinout-Example.png" width="400">
+<img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-USB-C-Cable-Pinout-Example.png" width="800">
 
 # USB-A 3.0 Pinout
 
