@@ -1,4 +1,4 @@
-These are supplemental pinout diagrams to those provided in [Fire's DIY Custom Cables Guide](https://firescc.com/mod-guides#/diy-custom-cables). The Fires guide is one of the best resources for getting started making custom Gamecube cables. After that you can find additional information on Gamecube to USB-C cables from [Hand Held Legends Gamecube Retro-C Cable Information](https://wiki.handheldlegend.com/gamecube-retro-c-cable-information) page.
+These are supplemental pinout diagrams to those provided in [Fire's DIY Custom Cables Guide](https://firescc.com/mod-guides#/diy-custom-cables). Fire's guide is one of the best resources for getting started making custom Gamecube cables. After that you can find additional information on Gamecube to USB-C cables from [Hand Held Legends Gamecube Retro-C Cable Information](https://wiki.handheldlegend.com/gamecube-retro-c-cable-information) page.
 
 # Mighty GCC Aviation Cable
 
