@@ -9,7 +9,7 @@ Mighty GCC Aviation Cables are made using XS6 Mini Aviation Connectors
 
 # GCC to USB-C Cable
 
-The GCC to USB-C pinout requires a 9 pin USB-C Connector often labeled for USB 3.0
+The GCC to USB-C pinout requires a 9+ pin USB-C Connector often labeled for USB 3.0
 
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-USB-C-Cable-Pinout.png" width="800">
 
@@ -24,6 +24,6 @@ To make a custom USB 3.0 cable with a USB-A on one end you will require a 9 pin 
 
 # USB-C 3.0 Pinout
 
-To make a custom USB 3.0 Cable with a USB-C on one or both ends you will need 9 pin USB-C Connectors. These are often labeled as for USB 3.0 and are less common then the 4 pin USB 2.0 connectors. If you are completing a USB-A to USB-C cable be sure to follow the Second End wiring as RX and TX are reversed to allow one end of the cables transmission lines to be connected to the other ends receiving lines.
+To make a custom USB 3.0 Cable with a USB-C on one or both ends you will need 9+ pin USB-C Connectors. Don't trust listing names that say 3.0 or 3.1 they often still only have 4 pads. If you are completing a USB-A to USB-C cable be sure to follow the Second End wiring as RX and TX are reversed to allow one end of the cables transmission lines to be connected to the other ends receiving lines.
 
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/USB-C-Cable-Pinout.png" width="800">
