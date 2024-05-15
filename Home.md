@@ -1,6 +1,10 @@
 ### Welcome to the Mighty GCC Resources Wiki!
 
-The information collected here was largely sourced through the communities on the [CustomGCC Discord](https://discord.gg/sac2cTD), [PhobGCC Discord](https://discord.gg/eNJ7xWMvxf) or from [Fire's Custom Controller Website](https://firescc.com/)! If you are a Mighty Oak Entertainment customer and you are having an issue with a purchase please reach out via DMs on [Etsy](https://www.etsy.com/ca/messages/new?with_id=739411173&referring_id=40711639&referring_type=shop&recipient_id=739411173) or through discord [@dracrius](https://discordapp.com/channels/@me/397553268844396575/). All other visitors please feel free to join the community discord's. They will usually be your best source for current information or help solving a Gamecube Controller problem you can't figure out.
+The information collected here was largely sourced through the communities on the [CustomGCC Discord](https://discord.gg/sac2cTD), [PhobGCC Discord](https://discord.gg/eNJ7xWMvxf) or from [Fire's Custom Controller Website](https://firescc.com/)! 
+
+If you are a Mighty Oak Entertainment customer and you are having an issue with a purchase please reach out via DMs on [Etsy](https://www.etsy.com/ca/messages/new?with_id=739411173&referring_id=40711639&referring_type=shop&recipient_id=739411173) or through discord [@dracrius](https://discordapp.com/channels/@me/397553268844396575/). 
+
+All other visitors please feel free to join the community discord's. They will usually be your best source for current information or help solving a Gamecube Controller problem you can't figure out.
 
 # CustomGCC
 <a href="https://customg.cc/">
