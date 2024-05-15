@@ -2,7 +2,7 @@ These are supplemental pinout diagrams to those provided in the [Fires DIY Custo
 
 # Mighty GCC Aviation Cable
 
-Mighty GCC Aviation Cables are made using XS6 Mini Aviation Connectors currently sourced from [Electrical Kingdom on Aliexpress](https://www.aliexpress.com/item/1005003624866445.html)
+Mighty GCC Aviation Cables are made using XS6 Mini Aviation Connectors
 
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/Mighty_GCC_Aviation_Cable-Controller_Side_Pinout.png" width="400">
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/Mighty_GCC_Aviation_Cable-Cable_Side_Pinout.png" width="400">
