@@ -1,6 +1,6 @@
 ### Welcome to the Mighty GCC Resources Wiki!
 
-The information collected here was largely sourced through the community on the [CustomGCC Discord](https://discord.gg/sac2cTD), [PhobGCC Discord](https://discord.gg/eNJ7xWMvxf) or from [Fires Custom Controller Website](https://firescc.com/)! Please join the community discord's if you are looking for help. This will usually be your best source for current information or help solving a problem you can't find information on.
+The information collected here was largely sourced through the communities on the [CustomGCC Discord](https://discord.gg/sac2cTD), [PhobGCC Discord](https://discord.gg/eNJ7xWMvxf) or from [Fires Custom Controller Website](https://firescc.com/)! Please join the community discord's if you are looking for help. This will usually be your best source for current information or help solving a problem you can't find information on.
 
 # CustomGCC
 <a href="https://customg.cc/">
