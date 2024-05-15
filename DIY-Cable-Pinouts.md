@@ -9,7 +9,7 @@ Mighty GCC Aviation Cables are made using XS6 Mini Aviation Connectors
 
 # GCC to USB-C Cable
 
-The GCC to USB-C pinout requires a 9+ pin USB-C Connector often labeled for USB 3.0
+The GCC to USB-C pinout requires a 9+ pin USB-C Connector
 
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-USB-C-Cable-Pinout.png" width="800">
 
