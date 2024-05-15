@@ -1,4 +1,4 @@
-### Welcome to the Mighty GCC Resources Wiki!
+### Welcome to the Mighty Gamecube Controller Resources Wiki!
 
 The information collected here was largely sourced through the communities on the [CustomGCC Discord](https://discord.gg/sac2cTD), [PhobGCC Discord](https://discord.gg/eNJ7xWMvxf) or from [Fire's Custom Controller Website](https://firescc.com/)! 
 
