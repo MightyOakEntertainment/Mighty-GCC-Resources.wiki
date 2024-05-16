@@ -23,7 +23,7 @@ This causes stress on the wires connection to the crimped pins. While a quality 
 Joking aside DO NOT spin your controller by it's cable. It might survive it half a dozen or more times but it is not designed to be swung around by the cable so do not expect a seller to warranty a controller if this is how you broke it!
 
 ### Don't Wrap You Cord Tight or Ball it Up
-This might seem dumb but just don't do it! Your modder may still help you out but it was your own fault if you broke a cable if this is how you take care of it. 
+This might seem dumb but just don't do it! Your modder may still help you out, but it was your own fault if you broke a cable, if this is how you take care of it. 
 
 DO NOT wrap cables around the controller,
 DO NOT ball up your cable and call it a day, 
