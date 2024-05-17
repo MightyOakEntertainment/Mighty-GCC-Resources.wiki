@@ -38,7 +38,7 @@ I'm not sure that I have to say this but the comment was made and it wouldn't su
 
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Documentation/Mario_SkipRope_GCC.png" width="800">
 
-## Don't Wrap You Cord Tight or Ball it Up
+## Don't Wrap Your Cord Tight or Ball it Up
 This might seem dumb but just don't do it! Your modder may still help you out, but it was your own fault if you broke a cable, if this is how you take care of it. 
 
 ### DO NOT wrap cables around the controller,
