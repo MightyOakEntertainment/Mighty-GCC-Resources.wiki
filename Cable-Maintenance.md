@@ -22,6 +22,9 @@ This causes stress on the wires connection to the crimped pins. While a quality 
 ### Don't Use Your Controller as a Weapon
 Joking aside DO NOT spin your controller by it's cable. It might survive it half a dozen or more times but it is not designed to be swung around by the cable so do not expect a seller to warranty a controller if this is how you broke it!
 
+### Don't Use Your Cable as a Jump Rope
+I'm not sure that I have to say this but the comment was made and it wouldn't surprise me! Please DO NOT use your cables be they removable or not as a jump rope. 3m / 10ft might be long enough but you are just trying to break your cable at that point. SO if you do this please bring a treat with your silly story when you return to your modder to BUY a new cable!
+
 ### Don't Wrap You Cord Tight or Ball it Up
 This might seem dumb but just don't do it! Your modder may still help you out, but it was your own fault if you broke a cable, if this is how you take care of it. 
 
