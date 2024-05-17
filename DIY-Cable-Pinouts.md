@@ -35,4 +35,4 @@ The resistors are generally installed inside the connector on each device rather
 
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/USB-C-Cable-Pinout.png" width="800">
 
-Additional Information on making 2.0 cables specifically for custom keyboards in this case can be found on this blog post by mini titled [DIY USB cables and how USB Type C is wired](https://anothersupersite.com/diy-usb-cables-and-how-usb-type-c-is-wired/). This was a great resource for plain text explanations of details of the CC lines without rooting through the spec.
+Additional Information on making 2.0 cables specifically for custom keyboards in this case can be found on this blog post by mini titled [DIY USB cables and how USB Type C is wired](https://anothersupersite.com/diy-usb-cables-and-how-usb-type-c-is-wired/). This was a great resource for plain text explanations of the CC lines without rooting through the spec sheets.
