@@ -28,7 +28,7 @@ This causes stress on the wires connection to the crimped pins. While a quality 
 
 # Void Your Warranty Level Don'ts
 
-### Don't Use Your Controller as a Weapon
+## Don't Use Your Controller as a Weapon
 Joking aside DO NOT spin your controller by it's cable. It might survive it half a dozen or more times but it is not designed to be swung around by the cable so do not expect a seller to warranty a controller if this is how you broke it!
 
 <img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Documentation/Cowgirl_Peach_GCC.png" width="400">
