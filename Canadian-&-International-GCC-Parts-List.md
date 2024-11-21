@@ -32,7 +32,7 @@ For those looking to avoid ordering from McMaster! These options come from my ow
     <th><a href="https://www.amazon.ca/dp/B0BTH26QPV?psc=1&ref=ppx_yo2ov_dt_b_product_details">https://www.amazon.ca/dp/B0BTH26QPV?psc=1&ref=ppx_yo2ov_dt_b_product_details</a></th>
 </tr>
 <tr>
-    <th>Stabilization Tape (works for fires guides)</th>
+    <th>Stabilization Tape (works for fires guides) - APT 0.012" Thick Low Friction UHMW Tape</th>
     <th><img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Logos/Canada.svg" width="50"></th>
     <th>Amazon.ca</th>
     <th><a href="https://www.amazon.ca/dp/B08CFYMM25?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1">https://www.amazon.ca/dp/B08CFYMM25?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1</a></th>
