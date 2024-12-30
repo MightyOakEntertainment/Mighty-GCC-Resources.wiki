@@ -16,6 +16,12 @@ For those looking to avoid ordering from McMaster! These options come from my ow
     <th><a href="https://www.aliexpress.com/item/1005004755619258.html">https://www.aliexpress.com/item/1005004755619258.html</a></th>
 </tr>
 <tr>
+    <th>(Liquid Wire) 28AMG 5 Core Tensility Wire per Meter</th>
+    <th><img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Logos/Flags/Canada.svg" width="50"></th>
+    <th>Digikey.ca</th>
+    <th><a href="https://www.digikey.ca/en/products/detail/tensility-international-corp/30-01126/24671150">https://www.digikey.ca/en/products/detail/tensility-international-corp/30-01126/24671150</a></th>
+</tr>
+<tr>
     <th>Ferrule Split-Ring</th>
     <th><img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Logos/Flags/Canada.svg" width="50"></th>
     <th>Digikey.ca</th>
