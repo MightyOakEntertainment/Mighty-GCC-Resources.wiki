@@ -216,7 +216,7 @@ The go to mouse clicks for ABXY and Triggers are <a href="https://omronfs.omron.
     <th><a href="https://www.aliexpress.com/item/1005007735927245.html">https://www.aliexpress.com/item/1005007735927245.html</a></th>
 </tr>
 <tr>
-    <th>(For boards without 2 pin through hole support) (Mouse Click) Kai Long SMD Mouse Switch 6*6*3.4</th>
+    <th>(For boards without 2 pin through hole support) (Mouse Click) Kai Long SMD Mouse Switch 6*6*3.4 (black 70gf, gray 100gf)</th>
     <th><img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Logos/Flags/International.svg" width="50"></th>
     <th>Aliexpress</th>
     <th><a href="https://www.aliexpress.com/item/1005005681735673.html">https://www.aliexpress.com/item/1005005681735673.html</a></th>
