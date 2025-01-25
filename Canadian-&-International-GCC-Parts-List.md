@@ -304,7 +304,7 @@ The go to mouse clicks for ABXY and Triggers are <a href="https://omronfs.omron.
     <th><a href="https://www.aliexpress.com/item/1005005745752613.html">https://www.aliexpress.com/item/1005005745752613.html</a></th>
 </tr>
 <tr>
-    <th>(Tactile) 6pcs Square 2PIN Mouse Tactile Switch 6x6x3.5mm 70gf (10 mil)</th>
+    <th>(Tactile) 6pcs Square 2PIN Mouse Tactile Switch 6x6x3.5mm (10 mil)</th>
     <th><img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Logos/Flags/International.svg" width="50"></th>
     <th>Aliexpress</th>
     <th><a href="https://www.aliexpress.com/item/1005007641379972.html">https://www.aliexpress.com/item/1005007641379972.html</a></th>
