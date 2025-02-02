@@ -1,5 +1,11 @@
 These are supplemental pinout diagrams to those provided in [Fire's DIY Custom Cables Guide](https://firescc.com/mod-guides#/diy-custom-cables). Fire's guide is one of the best resources for getting started making custom Gamecube cables. After that you can find additional information on Gamecube to USB-C cables from [Hand Held Legends Gamecube Retro-C Cable Information](https://docs.handheldlegend.com/s/portal/doc/gamecube-retro-c-cable-information-PdlHLu5LBR) page.
 
+# Direct GCC Cables
+
+A straight forward diagram of the 3 methods for wiring a Gamecube controller directly including USB-A and USB-C (4 pin / USB 2.0) variants for Phobs running [HOJA](https://github.com/HandHeldLegend/HOJA-PHOB-2.1) or [NaxGCC](https://git.naxdy.org/NaxdyOrg/NaxGCC-FW)
+
+<img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-Direct-Cable-Pinouts_Pinout.png" width="400">
+
 # Mighty GCC Aviation Cable
 
 Mighty GCC Aviation Cables are made using XS6 Mini Aviation Connectors
