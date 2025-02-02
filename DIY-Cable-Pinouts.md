@@ -4,7 +4,7 @@ These are supplemental pinout diagrams to those provided in [Fire's DIY Custom C
 
 A straight forward diagram of the 3 methods for wiring a Gamecube controller directly including USB-A and USB-C (4 pin / USB 2.0) variants for Phobs running [HOJA](https://github.com/HandHeldLegend/HOJA-PHOB-2.1) or [NaxGCC](https://git.naxdy.org/NaxdyOrg/NaxGCC-FW)
 
-<img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-Direct-Cable-Pinouts_Pinout.png" width="400">
+<img src="https://github.com/MightyOakEntertainment/Mighty-GCC-Resources/blob/main/Pinouts/GCC-Direct-Cable-Pinouts.png" width="400">
 
 # Mighty GCC Aviation Cable
 
